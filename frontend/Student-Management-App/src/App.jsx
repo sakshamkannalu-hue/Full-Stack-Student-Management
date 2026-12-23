@@ -5,7 +5,7 @@ import Navbar from "./components/Navbar.jsx";
 import StudentForm from "./components/StudentForm.jsx";
 import StudentList from "./components/StudentList.jsx";
 
-const API_URL = "http://localhost:5000/api/students";
+const API_URL = "https://full-stack-student-management-production.up.railway.app/api/students";
 
 export default function App() {
   const [students, setStudents] = useState([]);
